@@ -5,6 +5,11 @@
   "version": "1.0.0",
   "publisher": "local",
   "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ben-CA/vscode-export-diff.git"
+  },
   "engines": {
     "vscode": "^1.90.0"
   },
@@ -18,7 +23,7 @@
   ],
   "scripts": {
     "test": "node --test test/export.test.js",
-    "package": "npx --yes @vscode/vsce package --skip-license --allow-missing-repository --out export-diff.vsix"
+    "package": "npx --yes @vscode/vsce package --out export-diff.vsix"
   },
   "contributes": {
     "commands": [
